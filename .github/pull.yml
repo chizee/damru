@@ -1,0 +1,6 @@
+version: "1"
+rules:
+  - base: main
+    upstream: akwin1234:main
+    mergeMethod: hardreset
+    mergeUnstable: true
